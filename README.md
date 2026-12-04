@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/amanguptacse5-016/DSA/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/amanguptacse5-016/DSA/tree/master/0058-length-of-last-word) |
+| [0076-minimum-window-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0076-minimum-window-substring) |
 ## Math
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/amanguptacse5-016/DSA/tree/master/0013-roman-to-integer) |
+| [0076-minimum-window-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0076-minimum-window-substring) |
 ## Two Pointers
 |  |
 | ------- |
@@ -51,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
