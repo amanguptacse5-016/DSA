@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/amanguptacse5-016/DSA/tree/master/0014-longest-common-prefix) |
+| [0016-3sum-closest](https://github.com/amanguptacse5-016/DSA/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/amanguptacse5-016/DSA/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/amanguptacse5-016/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
@@ -45,10 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0016-3sum-closest](https://github.com/amanguptacse5-016/DSA/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/amanguptacse5-016/DSA/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
 ## Quicksort
 |  |
