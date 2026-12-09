@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/amanguptacse5-016/DSA/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/amanguptacse5-016/DSA/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/amanguptacse5-016/DSA/tree/master/0035-search-insert-position) |
+| [0046-permutations](https://github.com/amanguptacse5-016/DSA/tree/master/0046-permutations) |
 | [0066-plus-one](https://github.com/amanguptacse5-016/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
 ## Binary Search
@@ -100,4 +101,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/amanguptacse5-016/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/amanguptacse5-016/DSA/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
