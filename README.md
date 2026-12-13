@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/amanguptacse5-016/DSA/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/amanguptacse5-016/DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/amanguptacse5-016/DSA/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/amanguptacse5-016/DSA/tree/master/0013-roman-to-integer) |
 | [0076-minimum-window-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0076-minimum-window-substring) |
 | [0217-contains-duplicate](https://github.com/amanguptacse5-016/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/amanguptacse5-016/DSA/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/amanguptacse5-016/DSA/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/amanguptacse5-016/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/amanguptacse5-016/DSA/tree/master/0242-valid-anagram) |
 ## Quicksort
 |  |
 | ------- |
