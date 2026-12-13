@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/amanguptacse5-016/DSA/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/amanguptacse5-016/DSA/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/amanguptacse5-016/DSA/tree/master/0046-permutations) |
+| [0053-maximum-subarray](https://github.com/amanguptacse5-016/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/amanguptacse5-016/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/amanguptacse5-016/DSA/tree/master/0088-merge-sorted-array) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/amanguptacse5-016/DSA/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/amanguptacse5-016/DSA/tree/master/0062-unique-paths) |
 ## Combinatorics
 |  |
@@ -136,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/amanguptacse5-016/DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/amanguptacse5-016/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/amanguptacse5-016/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
