@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/amanguptacse5-016/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/amanguptacse5-016/DSA/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/amanguptacse5-016/DSA/tree/master/0217-contains-duplicate) |
 ## Binary Search
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/amanguptacse5-016/DSA/tree/master/0013-roman-to-integer) |
 | [0076-minimum-window-substring](https://github.com/amanguptacse5-016/DSA/tree/master/0076-minimum-window-substring) |
+| [0217-contains-duplicate](https://github.com/amanguptacse5-016/DSA/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/amanguptacse5-016/DSA/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/amanguptacse5-016/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/amanguptacse5-016/DSA/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/amanguptacse5-016/DSA/tree/master/0217-contains-duplicate) |
 ## Quicksort
 |  |
 | ------- |
