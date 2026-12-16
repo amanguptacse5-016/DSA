@@ -16,10 +16,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/amanguptacse5-016/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/amanguptacse5-016/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/amanguptacse5-016/DSA/tree/master/0238-product-of-array-except-self) |
+| [0704-binary-search](https://github.com/amanguptacse5-016/DSA/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/amanguptacse5-016/DSA/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/amanguptacse5-016/DSA/tree/master/0704-binary-search) |
 ## String
 |  |
 | ------- |
